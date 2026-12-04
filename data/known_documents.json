@@ -863,5 +863,12 @@
     "filter_tier": "TIER_1_NO_KEYWORD",
     "reject_reason": "Không chứa từ khóa chuyên ngành",
     "discovered_at": "2026-11-26 05:29:46"
+  },
+  "133c721d5a892c0ff6543e5ee6838bfa": {
+    "title": "Chương trình thực hiện Quy hoạch 4 vùng thời kỳ 2021 - 2030, tầm nhìn đến năm 2050",
+    "filtered_out": true,
+    "filter_tier": "TIER_1_NO_KEYWORD",
+    "reject_reason": "Không chứa từ khóa chuyên ngành",
+    "discovered_at": "2026-12-04 11:42:31"
   }
 }
