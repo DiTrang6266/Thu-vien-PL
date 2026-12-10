@@ -877,5 +877,12 @@
     "filter_tier": "TIER_1_NO_KEYWORD",
     "reject_reason": "Không chứa từ khóa chuyên ngành",
     "discovered_at": "2026-12-09 07:58:57"
+  },
+  "d206a7ec9b49a03c55d319aef42b1c97": {
+    "title": "Truyền thông chính sách đối với dự thảo Thông tư sửa đổi, bổ sung một số điều của các Thông tư trong lĩnh vực đường bộ",
+    "filtered_out": true,
+    "filter_tier": "TIER_1_NO_KEYWORD",
+    "reject_reason": "Không chứa từ khóa chuyên ngành",
+    "discovered_at": "2026-12-10 11:36:12"
   }
 }
