@@ -884,5 +884,19 @@
     "filter_tier": "TIER_1_NO_KEYWORD",
     "reject_reason": "Không chứa từ khóa chuyên ngành",
     "discovered_at": "2026-12-10 11:36:12"
+  },
+  "a8ede0183ea436f67f0ae1ce58a9691e": {
+    "title": "Bảo đảm trật tự, an toàn giao thông dịp nghỉ Tết và các lễ hội đầu xuân năm 2027",
+    "filtered_out": true,
+    "filter_tier": "TIER_1_NO_KEYWORD",
+    "reject_reason": "Không chứa từ khóa chuyên ngành",
+    "discovered_at": "2026-12-16 10:20:37"
+  },
+  "77ff2bddf1a5b0dc791e1834ebcbcd9b": {
+    "title": "Tăng cường bảo đảm trật tự, an toàn giao thông và chống ùn tắc trong tình hình mới",
+    "filtered_out": true,
+    "filter_tier": "TIER_1_NO_KEYWORD",
+    "reject_reason": "Không chứa từ khóa chuyên ngành",
+    "discovered_at": "2026-12-16 10:20:37"
   }
 }
