@@ -898,5 +898,12 @@
     "filter_tier": "TIER_1_NO_KEYWORD",
     "reject_reason": "Không chứa từ khóa chuyên ngành",
     "discovered_at": "2026-12-16 10:20:37"
+  },
+  "4bc0a064771d08d083ec4565a49d674d": {
+    "title": "Chỉ thị của Ban Bí thư về việc tổ chức Tết Nguyên đán Đinh Mùi năm 2027",
+    "filtered_out": true,
+    "filter_tier": "TIER_1_NO_KEYWORD",
+    "reject_reason": "Không chứa từ khóa chuyên ngành",
+    "discovered_at": "2026-12-21 02:42:11"
   }
 }
