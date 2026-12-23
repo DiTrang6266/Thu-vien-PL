@@ -905,5 +905,12 @@
     "filter_tier": "TIER_1_NO_KEYWORD",
     "reject_reason": "Không chứa từ khóa chuyên ngành",
     "discovered_at": "2026-12-21 02:42:11"
+  },
+  "c1285b05e2cb2464d87fba448973e427": {
+    "title": "Thông tư Hướng dẫn về nghiệp vụ kiểm soát thủ tục hành chính",
+    "filtered_out": true,
+    "filter_tier": "TIER_1_NO_KEYWORD",
+    "reject_reason": "Không chứa từ khóa chuyên ngành",
+    "discovered_at": "2026-12-23 03:39:24"
   }
 }
